@@ -66,6 +66,22 @@ msgid "As in the plugin settings"
 msgstr "Come nelle impostazioni del plugin"
 
 #: share-on-disbigle.php
+msgid "Position"
+msgstr "Posizione"
+
+#: share-on-disbigle.php
+msgid "After the content"
+msgstr "Dopo il contenuto"
+
+#: share-on-disbigle.php
+msgid "Before the content"
+msgstr "Prima del contenuto"
+
+#: share-on-disbigle.php
+msgid "Before and after the content"
+msgstr "Prima e dopo il contenuto"
+
+#: share-on-disbigle.php
 msgctxt "block title"
 msgid "Share on Disbigle"
 msgstr "Condividi su Disbigle"

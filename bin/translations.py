@@ -38,12 +38,20 @@ STRINGS = [
     (None, INTRO, False),
     (None, 'Show', True),
     (None, 'As in the plugin settings', True),
+    (None, 'Position', False),
+    (None, 'After the content', False),
+    (None, 'Before the content', False),
+    (None, 'Before and after the content', False),
     ('block title', 'Share on Disbigle', False),
     ('block description', BLOCK_DESC, False),
 ]
 
 T = {
     'it_IT': {
+        'Position': 'Posizione',
+        'After the content': 'Dopo il contenuto',
+        'Before the content': 'Prima del contenuto',
+        'Before and after the content': 'Prima e dopo il contenuto',
         'Share on Disbigle': 'Condividi su Disbigle',
         DESCRIPTION: 'Aggiunge ad articoli e pagine il pulsante «Condividi su Disbigle», così chi legge può pubblicarli su Disbigle, il social che collega Mastodon, diaspora* e Bluesky.',
         'Settings': 'Impostazioni',
@@ -61,6 +69,10 @@ T = {
         BLOCK_DESC: 'Un pulsante che condivide questa pagina su Disbigle.',
     },
     'es_ES': {
+        'Position': 'Posición',
+        'After the content': 'Después del contenido',
+        'Before the content': 'Antes del contenido',
+        'Before and after the content': 'Antes y después del contenido',
         'Share on Disbigle': 'Compartir en Disbigle',
         DESCRIPTION: 'Añade a entradas y páginas el botón «Compartir en Disbigle», para que tus lectores puedan publicarlas en Disbigle, la red social que conecta Mastodon, diaspora* y Bluesky.',
         'Settings': 'Ajustes',
@@ -78,6 +90,10 @@ T = {
         BLOCK_DESC: 'Un botón que comparte esta página en Disbigle.',
     },
     'fr_FR': {
+        'Position': 'Position',
+        'After the content': 'Après le contenu',
+        'Before the content': 'Avant le contenu',
+        'Before and after the content': 'Avant et après le contenu',
         'Share on Disbigle': 'Partager sur Disbigle',
         DESCRIPTION: 'Ajoute aux articles et aux pages le bouton « Partager sur Disbigle », pour que vos lecteurs puissent les publier sur Disbigle, le réseau social qui relie Mastodon, diaspora* et Bluesky.',
         'Settings': 'Réglages',
@@ -95,6 +111,10 @@ T = {
         BLOCK_DESC: 'Un bouton qui partage cette page sur Disbigle.',
     },
     'de_DE': {
+        'Position': 'Position',
+        'After the content': 'Nach dem Inhalt',
+        'Before the content': 'Vor dem Inhalt',
+        'Before and after the content': 'Vor und nach dem Inhalt',
         'Share on Disbigle': 'Auf Disbigle teilen',
         DESCRIPTION: 'Fügt Beiträgen und Seiten die Schaltfläche „Auf Disbigle teilen“ hinzu, damit deine Leser sie auf Disbigle posten können, dem sozialen Netzwerk, das Mastodon, diaspora* und Bluesky verbindet.',
         'Settings': 'Einstellungen',
@@ -112,6 +132,10 @@ T = {
         BLOCK_DESC: 'Eine Schaltfläche, die diese Seite auf Disbigle teilt.',
     },
     'zh_CN': {
+        'Position': '位置',
+        'After the content': '内容之后',
+        'Before the content': '内容之前',
+        'Before and after the content': '内容前后',
         'Share on Disbigle': '分享到 Disbigle',
         DESCRIPTION: '在文章和页面中添加「分享到 Disbigle」按钮，读者可以将其发布到 Disbigle——连接 Mastodon、diaspora* 和 Bluesky 的社交网络。',
         'Settings': '设置',

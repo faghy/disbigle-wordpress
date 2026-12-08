@@ -86,6 +86,13 @@ class Share_On_Disbigle_Settings {
 			'share_on_disbigle_main'
 		);
 		add_settings_field(
+			'position',
+			__( 'Position', 'share-on-disbigle' ),
+			array( __CLASS__, 'field_position' ),
+			'share-on-disbigle',
+			'share_on_disbigle_main'
+		);
+		add_settings_field(
 			'style',
 			__( 'Button', 'share-on-disbigle' ),
 			array( __CLASS__, 'field_style' ),
@@ -119,6 +126,8 @@ class Share_On_Disbigle_Settings {
 		$public               = array_diff( get_post_types( array( 'public' => true ) ), array( 'attachment' ) );
 		$chosen               = isset( $input['post_types'] ) && is_array( $input['post_types'] ) ? $input['post_types'] : array();
 		$output['post_types'] = array_values( array_intersect( array_map( 'sanitize_key', $chosen ), $public ) );
+
+		$output['position'] = isset( $input['position'] ) && in_array( $input['position'], array( 'before', 'both' ), true ) ? $input['position'] : 'after';
 
 		$output['style'] = isset( $input['style'] ) && 'icon' === $input['style'] ? 'icon' : 'full';
 
@@ -173,25 +182,54 @@ class Share_On_Disbigle_Settings {
 	}
 
 	/**
-	 * Button style radios.
+	 * Position radios: before the content, after it, or both.
 	 */
-	public static function field_style() {
-		$style   = Share_On_Disbigle::options()['style'];
-		$choices = array(
-			'full' => __( 'Logo and "Share on Disbigle"', 'share-on-disbigle' ),
-			'icon' => __( 'Logo only', 'share-on-disbigle' ),
+	public static function field_position() {
+		self::radios(
+			'position',
+			Share_On_Disbigle::options()['position'],
+			array(
+				'after'  => __( 'After the content', 'share-on-disbigle' ),
+				'before' => __( 'Before the content', 'share-on-disbigle' ),
+				'both'   => __( 'Before and after the content', 'share-on-disbigle' ),
+			)
 		);
+	}
+
+	/**
+	 * A group of radio buttons for one setting.
+	 *
+	 * @param string   $name    Setting key.
+	 * @param string   $current Current value.
+	 * @param string[] $choices Value => label.
+	 */
+	private static function radios( $name, $current, $choices ) {
 		echo '<fieldset>';
 		foreach ( $choices as $value => $label ) {
 			printf(
-				'<label><input type="radio" name="%s[style]" value="%s"%s /> %s</label><br />',
+				'<label><input type="radio" name="%s[%s]" value="%s"%s /> %s</label><br />',
 				esc_attr( Share_On_Disbigle::OPTION ),
+				esc_attr( $name ),
 				esc_attr( $value ),
-				checked( $style, $value, false ),
+				checked( $current, $value, false ),
 				esc_html( $label )
 			);
 		}
 		echo '</fieldset>';
+	}
+
+	/**
+	 * Button style radios.
+	 */
+	public static function field_style() {
+		self::radios(
+			'style',
+			Share_On_Disbigle::options()['style'],
+			array(
+				'full' => __( 'Logo and "Share on Disbigle"', 'share-on-disbigle' ),
+				'icon' => __( 'Logo only', 'share-on-disbigle' ),
+			)
+		);
 	}
 
 	/**

@@ -53,7 +53,7 @@ class Share_On_Disbigle {
 	/**
 	 * The saved settings, with defaults for anything missing.
 	 *
-	 * @return array{server: string, post_types: string[], style: string}
+	 * @return array{server: string, post_types: string[], position: string, style: string}
 	 */
 	public static function options() {
 		$saved = get_option( self::OPTION, array() );
@@ -61,6 +61,7 @@ class Share_On_Disbigle {
 		return array(
 			'server'     => isset( $saved['server'] ) && '' !== $saved['server'] ? $saved['server'] : SHARE_ON_DISBIGLE_DEFAULT_SERVER,
 			'post_types' => isset( $saved['post_types'] ) && is_array( $saved['post_types'] ) ? $saved['post_types'] : array( 'post' ),
+			'position'   => isset( $saved['position'] ) && in_array( $saved['position'], array( 'before', 'both' ), true ) ? $saved['position'] : 'after',
 			'style'      => isset( $saved['style'] ) && 'icon' === $saved['style'] ? 'icon' : 'full',
 		);
 	}
@@ -78,10 +79,10 @@ class Share_On_Disbigle {
 		}
 		$title = html_entity_decode( wp_strip_all_tags( get_the_title( $post ) ), ENT_QUOTES, 'UTF-8' );
 		$link  = get_permalink( $post );
-		$text  = '' !== trim( $title ) ? $title . "\n\n" . $link : $link;
+		$text  = '' !== trim( $title ) ? $title . ' ' . $link : $link;
 
 		/**
-		 * Filters the text put in the Disbigle composer (title and link by default).
+		 * Filters the text put in the Disbigle composer (title, a space and the link by default).
 		 *
 		 * @param string  $text The text.
 		 * @param WP_Post $post The post being shared.
@@ -127,7 +128,7 @@ class Share_On_Disbigle {
 	}
 
 	/**
-	 * Adds the button after the content of the chosen post types, on their own page.
+	 * Adds the button before and/or after the content of the chosen post types, on their own page.
 	 *
 	 * @param string $content The post content.
 	 * @return string
@@ -143,7 +144,11 @@ class Share_On_Disbigle {
 		if ( has_shortcode( $content, 'disbigle_share' ) || has_block( 'share-on-disbigle/button', $post ) ) {
 			return $content;
 		}
-		return $content . self::button( $post );
+		$button   = self::button( $post );
+		$position = self::options()['position'];
+		$before   = 'after' !== $position ? $button : '';
+		$after    = 'before' !== $position ? $button : '';
+		return $before . $content . $after;
 	}
 
 	/**
