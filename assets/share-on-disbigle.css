@@ -1,0 +1,43 @@
+.share-on-disbigle {
+	margin: 1.5em 0;
+}
+
+.wp-block-share-on-disbigle-button .share-on-disbigle {
+	margin: 0;
+}
+
+.share-on-disbigle__button {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5em;
+	padding: 0.45em 1em;
+	border: 1px solid #cf3200;
+	border-radius: 999px;
+	background: #fff;
+	color: #a32800;
+	font-size: 0.95em;
+	font-weight: 600;
+	line-height: 1.4;
+	text-decoration: none;
+	transition: background-color 0.15s ease;
+}
+
+.share-on-disbigle__button:hover,
+.share-on-disbigle__button:focus-visible {
+	background: #fff1eb;
+	color: #8a2200;
+	text-decoration: none;
+}
+
+.share-on-disbigle__button--icon {
+	padding: 0.45em;
+}
+
+.share-on-disbigle__icon {
+	display: block;
+	width: 20px;
+	height: 20px;
+	margin: 0;
+	border: 0;
+	box-shadow: none;
+}

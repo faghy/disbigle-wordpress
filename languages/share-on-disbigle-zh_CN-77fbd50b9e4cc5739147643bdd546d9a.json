@@ -1,0 +1,29 @@
+{
+	"translation-revision-date": "",
+	"generator": "bin/translations.py",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "zh_CN",
+				"plural-forms": "nplurals=2; plural=(n != 1);"
+			},
+			"Button": [
+				"按钮"
+			],
+			"Logo and \"Share on Disbigle\"": [
+				"标志和「分享到 Disbigle」"
+			],
+			"Logo only": [
+				"仅标志"
+			],
+			"Show": [
+				"显示"
+			],
+			"As in the plugin settings": [
+				"与插件设置相同"
+			]
+		}
+	}
+}

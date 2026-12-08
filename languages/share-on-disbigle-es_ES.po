@@ -1,0 +1,76 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Share on Disbigle 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/faghy/disbigle-wordpress/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: share-on-disbigle\n"
+"Language: es_ES\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: share-on-disbigle.php
+msgid "Share on Disbigle"
+msgstr "Compartir en Disbigle"
+
+#: share-on-disbigle.php
+msgid "Adds a \"Share on Disbigle\" button to posts and pages, so readers can post them on Disbigle, the social network that connects Mastodon, diaspora* and Bluesky."
+msgstr "Añade a entradas y páginas el botón «Compartir en Disbigle», para que tus lectores puedan publicarlas en Disbigle, la red social que conecta Mastodon, diaspora* y Bluesky."
+
+#: share-on-disbigle.php
+msgid "Settings"
+msgstr "Ajustes"
+
+#: share-on-disbigle.php
+msgid "Disbigle server"
+msgstr "Servidor de Disbigle"
+
+#: share-on-disbigle.php
+msgid "Show the button after"
+msgstr "Mostrar el botón después de"
+
+#: block/editor.js
+msgid "Button"
+msgstr "Botón"
+
+#: share-on-disbigle.php
+msgid "The Disbigle server must be an https address, like https://app.disbigle.com."
+msgstr "El servidor de Disbigle debe ser una dirección https, como https://app.disbigle.com."
+
+#: share-on-disbigle.php
+msgid "Where readers post what they share. Leave it as it is unless you run your own Disbigle server."
+msgstr "Donde los lectores publican lo que comparten. Déjalo así, salvo que tengas tu propio servidor de Disbigle."
+
+#: share-on-disbigle.php
+msgid "You can also place the button yourself with the <strong>Share on Disbigle</strong> block or the <code>[disbigle_share]</code> shortcode."
+msgstr "También puedes colocar el botón donde quieras con el bloque <strong>Compartir en Disbigle</strong> o el shortcode <code>[disbigle_share]</code>."
+
+#: block/editor.js
+msgid "Logo and \"Share on Disbigle\""
+msgstr "Logo y «Compartir en Disbigle»"
+
+#: block/editor.js
+msgid "Logo only"
+msgstr "Solo el logo"
+
+#: share-on-disbigle.php
+msgid "Readers who click the button land on Disbigle with your title and link ready to post. If they are not signed in, Disbigle asks them to sign in or join first."
+msgstr "Quien hace clic en el botón llega a Disbigle con el título y el enlace listos para publicar. Si no ha iniciado sesión, Disbigle le pide antes que entre o se registre."
+
+#: block/editor.js
+msgid "Show"
+msgstr "Mostrar"
+
+#: block/editor.js
+msgid "As in the plugin settings"
+msgstr "Como en los ajustes del plugin"
+
+#: share-on-disbigle.php
+msgctxt "block title"
+msgid "Share on Disbigle"
+msgstr "Compartir en Disbigle"
+
+#: share-on-disbigle.php
+msgctxt "block description"
+msgid "A button that shares this page on Disbigle."
+msgstr "Un botón que comparte esta página en Disbigle."

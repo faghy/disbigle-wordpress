@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "share-on-disbigle/button",
+	"title": "Share on Disbigle",
+	"category": "widgets",
+	"icon": "share",
+	"description": "A button that shares this page on Disbigle.",
+	"keywords": [ "share", "disbigle", "fediverse", "mastodon", "diaspora" ],
+	"textdomain": "share-on-disbigle",
+	"attributes": {
+		"display": {
+			"type": "string",
+			"enum": [ "", "full", "icon" ],
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "left", "center", "right" ]
+	},
+	"usesContext": [ "postId", "postType" ],
+	"editorScript": "file:./editor.js",
+	"style": "file:../assets/share-on-disbigle.css"
+}
